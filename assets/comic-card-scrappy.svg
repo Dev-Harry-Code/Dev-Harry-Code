@@ -23,7 +23,7 @@
     <polygon points="390,176 460,116 460,176" fill="#52525b" opacity="0.22"/>
     <line x1="390" y1="176" x2="460" y2="116" stroke="#52525b" stroke-width="2" opacity="0.7"/>
     <!-- Description lines -->
-    <text x="20" y="76" fill="#e4e4e7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">Web app for curating & filtering high-signal</text>
+    <text x="20" y="76" fill="#e4e4e7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">Web app for curating &amp; filtering high-signal</text>
     <text x="20" y="98" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">developer content streams in one focused feed.</text>
     <!-- Divider -->
     <line x1="20" y1="120" x2="438" y2="120" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4"/>

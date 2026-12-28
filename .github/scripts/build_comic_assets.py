@@ -14,7 +14,10 @@ def write_svg(name: str, content: str) -> None:
 
 
 def make_section_banner(filename: str, issue: str, title: str, subtitle: str, accent: str = "#dc2626") -> None:
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="100%" role="img" aria-label="{issue} {title}">
+    safe_issue = issue.replace("&", "&amp;")
+    safe_title = title.replace("&", "&amp;")
+    safe_subtitle = subtitle.replace("&", "&amp;")
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="100%" role="img" aria-label="{safe_issue} {safe_title}">
   <defs>
     <pattern id="ht-sec-{issue.replace(' ', '').replace('#', '')}" width="10" height="10" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.4" fill="#3f3f46" opacity="0.55"/>
@@ -40,9 +43,9 @@ def make_section_banner(filename: str, issue: str, title: str, subtitle: str, ac
     <line x1="800" y1="28" x2="928" y2="28" stroke="#f4f4f5" stroke-width="1.5" opacity="0.5"/>
     <line x1="780" y1="40" x2="928" y2="40" stroke="#71717a" stroke-width="1.5" opacity="0.6"/>
   </g>
-  <text x="26" y="34" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="18" letter-spacing="1.5">{issue}</text>
-  <text x="168" y="31" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="22" letter-spacing="2">{title}</text>
-  <text x="168" y="46" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">{subtitle}</text>
+  <text x="26" y="34" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="18" letter-spacing="1.5">{safe_issue}</text>
+  <text x="168" y="31" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="22" letter-spacing="2">{safe_title}</text>
+  <text x="168" y="46" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">{safe_subtitle}</text>
 </svg>"""
     write_svg(filename, svg)
 
@@ -126,17 +129,21 @@ def make_build_card(
     tags: list[str],
     accent: str = "#dc2626",
 ) -> None:
+    safe_title = title.replace("&", "&amp;")
+    safe_line1 = line1.replace("&", "&amp;")
+    safe_line2 = line2.replace("&", "&amp;")
     tag_svg = []
     tx = 20
     for tag in tags:
+        safe_tag = tag.replace("&", "&amp;")
         w = max(56, len(tag) * 7.8 + 18)
         tag_svg.append(
             f'<rect x="{tx}" y="138" width="{w:.0f}" height="24" fill="#09090b" stroke="#52525b" stroke-width="1.2"/>'
-            f'<text x="{tx + w / 2:.1f}" y="154" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">{tag}</text>'
+            f'<text x="{tx + w / 2:.1f}" y="154" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">{safe_tag}</text>'
         )
         tx += w + 8
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 184" width="100%" role="img" aria-label="{title}">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 184" width="100%" role="img" aria-label="{safe_title}">
   <defs>
     <pattern id="ht-{issue.replace('#', '')}" width="10" height="10" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.5" fill="#27272a"/>
@@ -156,13 +163,13 @@ def make_build_card(
     <rect x="4" y="4" width="456" height="36" fill="#09090b" stroke="#f4f4f5" stroke-width="1.5"/>
     <polygon points="4,4 96,4 82,40 4,40" fill="{accent}"/>
     <text x="16" y="27" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="14" letter-spacing="1.2">{issue}</text>
-    <text x="104" y="28" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="19" letter-spacing="1.4">{title}</text>
+    <text x="104" y="28" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="19" letter-spacing="1.4">{safe_title}</text>
     <!-- Diagonal corner burst -->
     <polygon points="390,176 460,116 460,176" fill="{accent}" opacity="0.22"/>
     <line x1="390" y1="176" x2="460" y2="116" stroke="{accent}" stroke-width="2" opacity="0.7"/>
     <!-- Description lines -->
-    <text x="20" y="76" fill="#e4e4e7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">{line1}</text>
-    <text x="20" y="98" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">{line2}</text>
+    <text x="20" y="76" fill="#e4e4e7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">{safe_line1}</text>
+    <text x="20" y="98" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">{safe_line2}</text>
     <!-- Divider -->
     <line x1="20" y1="120" x2="438" y2="120" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4"/>
     <!-- Tags -->

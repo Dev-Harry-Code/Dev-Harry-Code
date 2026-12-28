@@ -26,5 +26,5 @@
   </g>
   <text x="26" y="34" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="18" letter-spacing="1.5">ISSUE #02</text>
   <text x="168" y="31" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="22" letter-spacing="2">FEATURED BUILDS</text>
-  <text x="168" y="46" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">LIVE DEPLOYMENTS & OPEN-SOURCE REPOS</text>
+  <text x="168" y="46" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">LIVE DEPLOYMENTS &amp; OPEN-SOURCE REPOS</text>
 </svg>
