@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://devharrycode.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=E4E4E7&center=true&vCenter=true&random=false&width=640&lines=Polyglot+Programmer+%E2%80%A2+Full-Stack+Engineer+%E2%9A%A1;B.Tech+CS+(AI+%26+ML)+%40+JIET+Jodhpur+%F0%9F%A7%A0;National-Level+IT+Presenter+%26+Builder+%F0%9F%8F%86;Creative+Engineering+%E2%80%A2+WebGL+%E2%80%A2+Next.js+%E2%9C%A8;Shipping+AI-First+Web+Products+from+Jodhpur+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <a href="https://devharrycode.vercel.app"><img src="./assets/comic-tagline.svg" width="100%" alt="Full-Stack Engineer // AI &amp; ML // WebGL &amp; Three.js" /></a>
 </p>
 
 <p align="center">
