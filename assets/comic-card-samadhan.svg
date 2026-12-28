@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 184" width="100%" role="img" aria-label="SAMADHAN.AI PROTOTYPE">
   <defs>
-    <pattern id="ht-NO. 02" width="10" height="10" patternUnits="userSpaceOnUse">
+    <pattern id="ht-NO. 03" width="10" height="10" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.5" fill="#27272a"/>
       <circle cx="7" cy="7" r="1.1" fill="#3f3f46" opacity="0.6"/>
     </pattern>
-    <clipPath id="clip-NO. 02">
+    <clipPath id="clip-NO. 03">
       <rect x="4" y="4" width="456" height="172"/>
     </clipPath>
   </defs>
@@ -12,16 +12,16 @@
   <rect x="10" y="10" width="456" height="172" fill="#000000"/>
   <!-- Panel frame -->
   <rect x="4" y="4" width="456" height="172" fill="#18181b" stroke="#f4f4f5" stroke-width="2.5"/>
-  <g clip-path="url(#clip-NO. 02)">
-    <rect x="4" y="4" width="456" height="172" fill="url(#ht-NO. 02)"/>
+  <g clip-path="url(#clip-NO. 03)">
+    <rect x="4" y="4" width="456" height="172" fill="url(#ht-NO. 03)"/>
     <!-- Header stripe -->
     <rect x="4" y="4" width="456" height="36" fill="#09090b" stroke="#f4f4f5" stroke-width="1.5"/>
-    <polygon points="4,4 96,4 82,40 4,40" fill="#dc2626"/>
-    <text x="16" y="27" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="14" letter-spacing="1.2">NO. 02</text>
+    <polygon points="4,4 96,4 82,40 4,40" fill="#52525b"/>
+    <text x="16" y="27" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="14" letter-spacing="1.2">NO. 03</text>
     <text x="104" y="28" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="19" letter-spacing="1.4">SAMADHAN.AI PROTOTYPE</text>
     <!-- Diagonal corner burst -->
-    <polygon points="390,176 460,116 460,176" fill="#dc2626" opacity="0.22"/>
-    <line x1="390" y1="176" x2="460" y2="116" stroke="#dc2626" stroke-width="2" opacity="0.7"/>
+    <polygon points="390,176 460,116 460,176" fill="#52525b" opacity="0.22"/>
+    <line x1="390" y1="176" x2="460" y2="116" stroke="#52525b" stroke-width="2" opacity="0.7"/>
     <!-- Description lines -->
     <text x="20" y="76" fill="#e4e4e7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">AI-powered civic issue reporting &amp; triage platform</text>
     <text x="20" y="98" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Built for rapid citizen submissions &amp; live tracking.</text>
