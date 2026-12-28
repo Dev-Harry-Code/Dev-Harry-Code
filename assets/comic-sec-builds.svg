@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="100%" role="img" aria-label="ISSUE #02 FEATURED BUILDS">
+  <defs>
+    <pattern id="ht-sec-ISSUE02" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#3f3f46" opacity="0.55"/>
+      <circle cx="7" cy="7" r="1.0" fill="#52525b" opacity="0.35"/>
+    </pattern>
+    <pattern id="mesh-ISSUE02" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#27272a" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- Hard ink shadow -->
+  <rect x="6" y="8" width="948" height="48" fill="#000000" transform="skewX(-8) translate(4,0)"/>
+  <!-- Main panel -->
+  <g transform="skewX(-8) translate(4,0)">
+    <rect x="2" y="4" width="948" height="48" fill="#18181b" stroke="#f4f4f5" stroke-width="2.5"/>
+    <rect x="2" y="4" width="948" height="48" fill="url(#ht-sec-ISSUE02)"/>
+    <!-- Right diagonal mesh -->
+    <polygon points="720,4 950,4 950,52 670,52" fill="url(#mesh-ISSUE02)" opacity="0.9"/>
+    <!-- Accent issue block -->
+    <polygon points="2,4 148,4 128,52 2,52" fill="#dc2626"/>
+    <line x1="148" y1="4" x2="128" y2="52" stroke="#f4f4f5" stroke-width="2.5"/>
+    <!-- Speed lines -->
+    <line x1="760" y1="16" x2="928" y2="16" stroke="#dc2626" stroke-width="2" opacity="0.85"/>
+    <line x1="800" y1="28" x2="928" y2="28" stroke="#f4f4f5" stroke-width="1.5" opacity="0.5"/>
+    <line x1="780" y1="40" x2="928" y2="40" stroke="#71717a" stroke-width="1.5" opacity="0.6"/>
+  </g>
+  <text x="26" y="34" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="18" letter-spacing="1.5">ISSUE #02</text>
+  <text x="168" y="31" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="22" letter-spacing="2">FEATURED BUILDS</text>
+  <text x="168" y="46" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">LIVE DEPLOYMENTS & OPEN-SOURCE REPOS</text>
+</svg>

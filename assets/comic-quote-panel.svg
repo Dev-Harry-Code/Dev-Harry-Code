@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" width="100%" role="img" aria-label="Comic transmission quote">
+  <defs>
+    <pattern id="ht-quote" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.5" fill="#27272a"/>
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="942" height="92" fill="#000000"/>
+  <rect x="4" y="4" width="942" height="92" fill="#18181b" stroke="#f4f4f5" stroke-width="2.5"/>
+  <rect x="4" y="4" width="942" height="92" fill="url(#ht-quote)"/>
+  <!-- Caption box top-left -->
+  <polygon points="4,4 220,4 206,28 4,28" fill="#fbbf24" stroke="#09090b" stroke-width="2"/>
+  <text x="16" y="21" fill="#09090b" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="12.5" letter-spacing="1.4">NARRATOR // TRANSMISSION</text>
+  <!-- Quote text -->
+  <text x="475" y="56" text-anchor="middle" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="22" letter-spacing="1.2">“FIRST, SOLVE THE PROBLEM. THEN, WRITE THE CODE.”</text>
+  <text x="475" y="80" text-anchor="middle" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.5">— JOHN JOHNSON // COMPILED FOR EARTH-2026</text>
+</svg>
