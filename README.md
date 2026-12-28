@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f766e,100:10b981&height=220&section=header&text=Hi!%20I'm%20Harshal%20%E2%9A%A1&desc=MaTriX%20Programmer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%2FML%20Engineer&descSize=18&descAlignY=64&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Harshal Sharma Banner" />
+  <a href="https://devharrycode.vercel.app" title="DEV-HARRY-CODE — interactive pixel-grid banner"><img src="https://raw.githubusercontent.com/Dev-Harry-Code/Dev-Harry-Code/main/assets/dev-harry-code-banner.svg" width="100%" alt="DEV-HARRY-CODE" /></a>
 </p>
 
 <p align="center">
