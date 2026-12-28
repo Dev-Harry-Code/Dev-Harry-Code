@@ -37,36 +37,11 @@
   <img src="./assets/comic-sec-origin.svg" width="100%" alt="Issue #01 Origin & Terminal" />
 </p>
 
-<p align="center">
-  <img src="./assets/matrix-terminal.svg" width="100%" alt="Animated macOS Terminal" />
-</p>
-
-<details>
-  <summary align="center"><b>⚡ Click to expand full CLI system specs, academic track &amp; engineering logs</b></summary>
-  <br />
-
-```yaml
-system_owner:
-  handle: "Dev-Harry-Code"
-  name: "Harshal Sharma"
-  alias: "MaTriX Programmer"
-  location: "Jodhpur, Rajasthan, India (UTC+05:30)"
-  portfolio: "https://devharrycode.vercel.app"
-
-academic_and_leadership_log:
-  undergraduate: "B.Tech in Computer Science (AI & ML) @ JIET Group of Institutions, Jodhpur (2026-2030)"
-  schooling: "Delhi Public School, Jodhpur (Physics, Chemistry, Mathematics & Computer Science)"
-  leadership_role: "Ex-President, IT Committee @ Delhi Public School Jodhpur"
-  distinctions: "National-Level IT Fest Presenter & Technical Representative"
-
-engineering_focus:
-  frontend_and_3d: ["Next.js", "React", "TypeScript", "Three.js", "WebGL Shaders", "Tailwind CSS"]
-  backend_and_ai: ["Python", "FastAPI", "Node.js", "LLM Workflows", "PostgreSQL", "MongoDB", "Firebase"]
-  systems_languages: ["C", "C++", "Rust"]
-  current_directive: "Shipping AI-assisted web platforms and liquid-glass 3D interfaces."
-```
-
-</details>
+- **Identity:** Harshal Sharma (`@Dev-Harry-Code`) · *MaTriX Programmer* · Jodhpur, Rajasthan, India
+- **Education:** B.Tech in Computer Science (AI & ML) @ **JIET Group of Institutions** (2026–2030) · DPS Jodhpur alumni
+- **Leadership:** Ex-President, IT Committee @ DPS Jodhpur · National-Level IT Fest Presenter
+- **Focus:** Next.js, TypeScript, Three.js / WebGL shaders, Python, FastAPI, LLM workflows & systems (`C / C++ / Rust`)
+- **Current Mission:** Shipping AI-assisted web platforms and liquid-glass 3D interfaces → [devharrycode.vercel.app](https://devharrycode.vercel.app)
 
 <p align="center">
   <img src="./assets/comic-sec-builds.svg" width="100%" alt="Issue #02 Featured Builds" />
