@@ -103,7 +103,7 @@ FONT_5X7 = {
     ],
 }
 
-TEXT = "DEV-HARRY-CODE"
+TEXT = "DEVHARRYCODE"
 SCALE_X = 1
 SCALE_Y = 2
 GAP = 2
@@ -170,20 +170,20 @@ def generate_svg(out_path: Path) -> None:
                 f'<rect class="{cls} v{v} d{d:03d}" x="{x:g}" y="{y:g}" width="7" height="7" rx="1"/>'
             )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="100%" role="img" aria-label="DEV-HARRY-CODE animated pixel-grid banner">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="100%" role="img" aria-label="DEVHARRYCODE animated pixel-grid banner">
 <defs>
   <clipPath id="frame-clip"><rect x="0" y="0" width="{WIDTH}" height="{HEIGHT}" rx="10" ry="10"/></clipPath>
-  <pattern id="grid-slots" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0.5" y="0.5" width="7" height="7" rx="1" fill="#07101f"/></pattern>
+  <pattern id="grid-slots" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0.5" y="0.5" width="7" height="7" rx="1" fill="#1a0a0d"/></pattern>
   <linearGradient id="top-sheen" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-    <stop offset="20%" stop-color="#38bdf8" stop-opacity=".75"/>
-    <stop offset="50%" stop-color="#60a5fa" stop-opacity=".9"/>
-    <stop offset="80%" stop-color="#818cf8" stop-opacity=".75"/>
-    <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#f87171" stop-opacity="0"/>
+    <stop offset="20%" stop-color="#f87171" stop-opacity=".75"/>
+    <stop offset="50%" stop-color="#ef4444" stop-opacity=".9"/>
+    <stop offset="80%" stop-color="#dc2626" stop-opacity=".75"/>
+    <stop offset="100%" stop-color="#dc2626" stop-opacity="0"/>
   </linearGradient>
 </defs>
 <style>
-.r{{fill:#1d4ed8}}
+.r{{fill:#b91c1c}}
 .w{{fill:#ffffff}}
 .r,.w{{transform-box:fill-box;transform-origin:center;animation-duration:1.1s,3.6s;animation-iteration-count:1,infinite;animation-fill-mode:both,none;animation-timing-function:cubic-bezier(0.16,1,0.3,1),ease-in-out;transition:fill .16s ease,scale .16s ease}}
 .r.v0{{animation-name:fly0,waveR}}
@@ -198,16 +198,16 @@ def generate_svg(out_path: Path) -> None:
 @keyframes fly1{{0%{{opacity:0;transform:translate(-92px,-132px) scale(0.35)}}18%{{opacity:1;transform:translate(-69px,-99px) scale(0.55)}}100%{{opacity:1;transform:translate(0,0) scale(1)}}}}
 @keyframes fly2{{0%{{opacity:0;transform:translate(-142px,-96px) scale(0.35)}}18%{{opacity:1;transform:translate(-106px,-72px) scale(0.55)}}100%{{opacity:1;transform:translate(0,0) scale(1)}}}}
 @keyframes fly3{{0%{{opacity:0;transform:translate(-106px,-118px) scale(0.35)}}18%{{opacity:1;transform:translate(-79px,-88px) scale(0.55)}}100%{{opacity:1;transform:translate(0,0) scale(1)}}}}
-@keyframes waveR{{0%,32%,100%{{translate:0 0;scale:1;fill:#1d4ed8}}6%{{translate:0 1.4px;scale:0.74;fill:#1e3a8a}}15%{{translate:-1.5px -5.5px;scale:1.20;fill:#38bdf8}}24%{{translate:0 1px;scale:0.94;fill:#2563eb}}}}
-@keyframes waveW{{0%,32%,100%{{translate:0 0;scale:1;fill:#ffffff}}6%{{translate:0 1.2px;scale:0.86;fill:#dbeafe}}15%{{translate:-1.5px -5.5px;scale:1.16;fill:#ffffff}}24%{{translate:0 0.8px;scale:0.96;fill:#eff6ff}}}}
+@keyframes waveR{{0%,32%,100%{{translate:0 0;scale:1;fill:#b91c1c}}6%{{translate:0 1.4px;scale:0.74;fill:#7f1d1d}}15%{{translate:-1.5px -5.5px;scale:1.20;fill:#f87171}}24%{{translate:0 1px;scale:0.94;fill:#dc2626}}}}
+@keyframes waveW{{0%,32%,100%{{translate:0 0;scale:1;fill:#ffffff}}6%{{translate:0 1.2px;scale:0.86;fill:#fee2e2}}15%{{translate:-1.5px -5.5px;scale:1.16;fill:#ffffff}}24%{{translate:0 0.8px;scale:0.96;fill:#fef2f2}}}}
 @media (hover:hover) and (pointer:fine){{
-rect.r:hover,rect.r:active{{fill:#38bdf8;scale:1.25}}
-rect.w:hover,rect.w:active{{fill:#93c5fd;scale:1.25}}
+rect.r:hover,rect.r:active{{fill:#f87171;scale:1.25}}
+rect.w:hover,rect.w:active{{fill:#fca5a5;scale:1.25}}
 }}
 {delay_css}
 @media (prefers-reduced-motion:reduce){{.r,.w{{animation:none!important;opacity:1!important;transform:none!important;translate:0 0!important;scale:1!important}}}}
 </style>
-<rect width="{WIDTH}" height="{HEIGHT}" rx="10" fill="#050814"/>
+<rect width="{WIDTH}" height="{HEIGHT}" rx="10" fill="#0f0506"/>
 <g clip-path="url(#frame-clip)">
   <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#grid-slots)"/>
   <g>

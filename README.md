@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://devharrycode.vercel.app" title="DEV-HARRY-CODE — interactive pixel-grid banner"><img src="https://raw.githubusercontent.com/Dev-Harry-Code/Dev-Harry-Code/main/assets/dev-harry-code-banner.svg" width="100%" alt="DEV-HARRY-CODE" /></a>
+  <a href="https://devharrycode.vercel.app" title="DEVHARRYCODE — interactive pixel-grid banner"><img src="https://raw.githubusercontent.com/Dev-Harry-Code/Dev-Harry-Code/main/assets/dev-harry-code-banner.svg" width="100%" alt="DEVHARRYCODE" /></a>
 </p>
 
 <p align="center">
