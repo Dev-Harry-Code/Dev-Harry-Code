@@ -226,8 +226,17 @@ def main() -> None:
     make_section_banner("comic-sec-activity.svg", "ISSUE #05", "ACTIVITY LOG", "CONTRIBUTION GRID & SNAKE", "#dc2626")
 
     make_build_card(
-        "comic-card-portfolio.svg",
+        "comic-card-spa.svg",
         "NO. 01",
+        "SOMETHING POTENTIALLY ABSOLUTE",
+        "Flagship JavaScript build & creative experiment",
+        "Exploring ambitious interactive web architecture.",
+        ["JAVASCRIPT", "WEB APP", "OPEN SOURCE"],
+        "#dc2626",
+    )
+    make_build_card(
+        "comic-card-portfolio.svg",
+        "NO. 02",
         "DEVHARRYCODE PORTFOLIO",
         "Interactive 3D Liquid-Glass developer portfolio",
         "Custom WebGL mouse shaders & macOS -zsh terminal.",
@@ -236,29 +245,20 @@ def main() -> None:
     )
     make_build_card(
         "comic-card-samadhan.svg",
-        "NO. 02",
+        "NO. 03",
         "SAMADHAN.AI PROTOTYPE",
         "AI-powered civic issue reporting & triage platform",
         "Built for rapid citizen submissions & live tracking.",
         ["TYPESCRIPT", "REACT", "AI WORKFLOW", "VERCEL"],
-        "#dc2626",
+        "#52525b",
     )
     make_build_card(
         "comic-card-scrappy.svg",
-        "NO. 03",
+        "NO. 04",
         "SCRAPPY",
         "Web app for curating & filtering high-signal",
         "developer content streams in one focused feed.",
         ["TYPESCRIPT", "FULL-STACK"],
-        "#52525b",
-    )
-    make_build_card(
-        "comic-card-odin.svg",
-        "NO. 04",
-        "ODIN WATCHES & RECIPES",
-        "Responsive frontend interfaces with custom CSS grids",
-        "Semantic HTML5 & luxury product showcase layouts.",
-        ["HTML5", "CSS3", "UI CRAFT"],
         "#52525b",
     )
 

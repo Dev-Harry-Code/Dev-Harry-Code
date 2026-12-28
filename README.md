@@ -46,11 +46,11 @@
 </p>
 
 <p align="center">
-  <a href="https://devharrycode.vercel.app"><img src="./assets/comic-card-portfolio.svg" width="49%" alt="DevHarryCode Portfolio" /></a>&nbsp;<a href="https://samadhan-ai-prototype.vercel.app"><img src="./assets/comic-card-samadhan.svg" width="49%" alt="Samadhan.ai Prototype" /></a>
+  <a href="https://github.com/Dev-Harry-Code/somethingPotentiallyAbsolute"><img src="./assets/comic-card-spa.svg" width="49%" alt="somethingPotentiallyAbsolute" /></a>&nbsp;<a href="https://devharrycode.vercel.app"><img src="./assets/comic-card-portfolio.svg" width="49%" alt="DevHarryCode Portfolio" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dev-Harry-Code/Scrappy"><img src="./assets/comic-card-scrappy.svg" width="49%" alt="Scrappy" /></a>&nbsp;<a href="https://github.com/Dev-Harry-Code/odin-watches"><img src="./assets/comic-card-odin.svg" width="49%" alt="Odin Watches & Recipes" /></a>
+  <a href="https://samadhan-ai-prototype.vercel.app"><img src="./assets/comic-card-samadhan.svg" width="49%" alt="Samadhan.ai Prototype" /></a>&nbsp;<a href="https://github.com/Dev-Harry-Code/Scrappy"><img src="./assets/comic-card-scrappy.svg" width="49%" alt="Scrappy" /></a>
 </p>
 
 <p align="center">

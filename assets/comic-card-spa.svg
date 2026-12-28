@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 184" width="100%" role="img" aria-label="SOMETHING POTENTIALLY ABSOLUTE">
+  <defs>
+    <pattern id="ht-NO. 01" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#27272a"/>
+      <circle cx="7" cy="7" r="1.1" fill="#3f3f46" opacity="0.6"/>
+    </pattern>
+    <clipPath id="clip-NO. 01">
+      <rect x="4" y="4" width="456" height="172"/>
+    </clipPath>
+  </defs>
+  <!-- Hard ink shadow -->
+  <rect x="10" y="10" width="456" height="172" fill="#000000"/>
+  <!-- Panel frame -->
+  <rect x="4" y="4" width="456" height="172" fill="#18181b" stroke="#f4f4f5" stroke-width="2.5"/>
+  <g clip-path="url(#clip-NO. 01)">
+    <rect x="4" y="4" width="456" height="172" fill="url(#ht-NO. 01)"/>
+    <!-- Header stripe -->
+    <rect x="4" y="4" width="456" height="36" fill="#09090b" stroke="#f4f4f5" stroke-width="1.5"/>
+    <polygon points="4,4 96,4 82,40 4,40" fill="#dc2626"/>
+    <text x="16" y="27" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="14" letter-spacing="1.2">NO. 01</text>
+    <text x="104" y="28" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="19" letter-spacing="1.4">SOMETHING POTENTIALLY ABSOLUTE</text>
+    <!-- Diagonal corner burst -->
+    <polygon points="390,176 460,116 460,176" fill="#dc2626" opacity="0.22"/>
+    <line x1="390" y1="176" x2="460" y2="116" stroke="#dc2626" stroke-width="2" opacity="0.7"/>
+    <!-- Description lines -->
+    <text x="20" y="76" fill="#e4e4e7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">Flagship JavaScript build &amp; creative experiment</text>
+    <text x="20" y="98" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Exploring ambitious interactive web architecture.</text>
+    <!-- Divider -->
+    <line x1="20" y1="120" x2="438" y2="120" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <!-- Tags -->
+    <rect x="20" y="138" width="96" height="24" fill="#09090b" stroke="#52525b" stroke-width="1.2"/><text x="68.0" y="154" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">JAVASCRIPT</text><rect x="124.0" y="138" width="73" height="24" fill="#09090b" stroke="#52525b" stroke-width="1.2"/><text x="160.3" y="154" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">WEB APP</text><rect x="204.6" y="138" width="104" height="24" fill="#09090b" stroke="#52525b" stroke-width="1.2"/><text x="256.5" y="154" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">OPEN SOURCE</text>
+  </g>
+</svg>
