@@ -75,8 +75,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dev-Harry-Code&show_icons=true&hide_border=true&count_private=true&title_color=ef4444&icon_color=a1a1aa&text_color=e4e4e7&bg_color=09090b" height="175" alt="GitHub Stats" />&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Harry-Code&layout=compact&hide_border=true&langs_count=8&title_color=ef4444&text_color=e4e4e7&bg_color=09090b" height="175" alt="Top Languages" />
+  <img src="./assets/comic-stats-card.svg" width="49%" alt="GitHub Stats" />&nbsp;<img src="./assets/comic-langs-card.svg" width="49%" alt="Top Languages" />
 </p>
 
 <p align="center">

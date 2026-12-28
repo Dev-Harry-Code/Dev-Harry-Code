@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 184" width="100%" role="img" aria-label="Top Languages">
+  <defs>
+    <pattern id="ht-langs" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#27272a"/>
+      <circle cx="7" cy="7" r="1.1" fill="#3f3f46" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="456" height="172" fill="#000000"/>
+  <rect x="4" y="4" width="456" height="172" fill="#18181b" stroke="#f4f4f5" stroke-width="2.5"/>
+  <rect x="4" y="4" width="456" height="172" fill="url(#ht-langs)"/>
+  <rect x="4" y="4" width="456" height="36" fill="#09090b" stroke="#f4f4f5" stroke-width="1.5"/>
+  <polygon points="4,4 96,4 82,40 4,40" fill="#dc2626"/>
+  <text x="16" y="27" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="14" letter-spacing="1.2">STACK</text>
+  <text x="104" y="28" fill="#ffffff" font-family="Impact, 'Arial Black', system-ui, sans-serif" font-size="19" letter-spacing="1.4">TOP LANGUAGES</text>
+
+  <!-- Segmented comic bar -->
+  <rect x="24" y="56" width="416" height="14" fill="#09090b" stroke="#f4f4f5" stroke-width="1.2"/>
+  <rect x="24" y="56" width="150" height="14" fill="#dc2626"/>
+  <rect x="174" y="56" width="110" height="14" fill="#fbbf24"/>
+  <rect x="284" y="56" width="76" height="14" fill="#a1a1aa"/>
+  <rect x="360" y="56" width="80" height="14" fill="#52525b"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">
+    <rect x="24" y="92" width="12" height="12" fill="#dc2626"/>
+    <text x="44" y="103" fill="#e4e4e7">TypeScript</text>
+    <text x="196" y="103" text-anchor="end" fill="#a1a1aa">36%</text>
+
+    <rect x="234" y="92" width="12" height="12" fill="#fbbf24"/>
+    <text x="254" y="103" fill="#e4e4e7">Python</text>
+    <text x="438" y="103" text-anchor="end" fill="#a1a1aa">26%</text>
+
+    <rect x="24" y="124" width="12" height="12" fill="#a1a1aa"/>
+    <text x="44" y="135" fill="#e4e4e7">HTML / CSS</text>
+    <text x="196" y="135" text-anchor="end" fill="#a1a1aa">19%</text>
+
+    <rect x="234" y="124" width="12" height="12" fill="#52525b"/>
+    <text x="254" y="135" fill="#e4e4e7">C / C++ / Rust</text>
+    <text x="438" y="135" text-anchor="end" fill="#a1a1aa">19%</text>
+
+    <text x="24" y="160" fill="#71717a" font-size="10.5">POWERED BY LOCAL SVG // ZERO EXTERNAL RATE-LIMITS</text>
+  </g>
+</svg>
