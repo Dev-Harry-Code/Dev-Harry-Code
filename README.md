@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://devharrycode.vercel.app" title="DEVHARRYCODE — animated pixel-grid banner"><img src="./assets/dev-harry-code-banner.svg" width="100%" alt="DEVHARRYCODE" /></a>
+  <a href="https://www.devharrycode.com" title="DEVHARRYCODE — animated pixel-grid banner"><img src="./assets/dev-harry-code-banner.svg" width="100%" alt="DEVHARRYCODE" /></a>
 </p>
 
 <p align="center">
@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://devharrycode.vercel.app"><img src="./assets/comic-tagline.svg" width="100%" alt="Full-Stack Engineer // AI &amp; ML // WebGL &amp; Three.js" /></a>
+  <a href="https://www.devharrycode.com"><img src="./assets/comic-tagline.svg" width="100%" alt="Full-Stack Engineer // AI &amp; ML // WebGL &amp; Three.js" /></a>
 </p>
 
 <p align="center">
-  <a href="https://devharrycode.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-devharrycode.vercel.app-dc2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090b" alt="Portfolio" />
+  <a href="https://www.devharrycode.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-www.devharrycode.com-dc2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090b" alt="Portfolio" />
   </a>&nbsp;
   <a href="https://linkedin.com/in/devharry" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Harshal_Sharma-3f3f46?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b" alt="LinkedIn" />
@@ -39,14 +39,14 @@
 - **Education:** B.Tech in Computer Science (AI & ML) @ **JIET Group of Institutions** (2026–2030) · DPS Jodhpur alumni
 - **Leadership:** Ex-President, IT Committee @ DPS Jodhpur · National-Level IT Fest Presenter
 - **Focus:** Next.js, TypeScript, Three.js / WebGL shaders, Python, FastAPI, LLM workflows & systems (`C / C++ / Rust`)
-- **Current Mission:** Shipping AI-assisted web platforms and liquid-glass 3D interfaces → [devharrycode.vercel.app](https://devharrycode.vercel.app)
+- **Current Mission:** Shipping AI-assisted web platforms and liquid-glass 3D interfaces → [www.devharrycode.com](https://www.devharrycode.com)
 
 <p align="center">
   <img src="./assets/comic-sec-builds.svg" width="100%" alt="Issue #02 Featured Builds" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dev-Harry-Code/somethingPotentiallyAbsolute"><img src="./assets/comic-card-spa.svg" width="49%" alt="somethingPotentiallyAbsolute" /></a>&nbsp;<a href="https://devharrycode.vercel.app"><img src="./assets/comic-card-portfolio.svg" width="49%" alt="DevHarryCode Portfolio" /></a>
+  <a href="https://github.com/Dev-Harry-Code/somethingPotentiallyAbsolute"><img src="./assets/comic-card-spa.svg" width="49%" alt="somethingPotentiallyAbsolute" /></a>&nbsp;<a href="https://www.devharrycode.com"><img src="./assets/comic-card-portfolio.svg" width="49%" alt="DevHarryCode Portfolio" /></a>
 </p>
 
 <p align="center">
